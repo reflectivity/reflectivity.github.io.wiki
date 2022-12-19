@@ -28,7 +28,13 @@ ACTION: Andrew Nelson to start this going. Tom Arnold is going to create the age
  - they already have a well developed format. What is the value proposition for them using the format?
  - > [name=MS] Perhaps we should have a converter to swap from X-ray file (xrdml/rasx) to ort?
  - should we contact a manufacturer? Seems negligent not to do so. It was suggested that Christy would be a good person to do that. Max will talk to Christy.
- - 
 
 8. Discussion on how to include uncertainties on quantities mentioned in the header.
+
+9. News
+- A request was made to provide some news items for dissemination to the mailing list.
+
+10. Planning for AGMs
+- The 2023 AGM will be a simple online meeting to discuss any administrative issues and hold votes on any issues that require them (e.g. the stautes discussed above)
+- The 2024 AGM is proposed as a satelite meeting of SXNS. Tom will contact the organisers to begin this discussion. 
 
